@@ -15,7 +15,7 @@
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.1.1",
+    "@fontsource/inter": "^5.2.5",
     "@fontsource/lato": "^5.1.1",
     "@headlessui/react": "^2.2.0",
     "@heroicons/react": "1.0.6",
@@ -43,8 +43,8 @@
     "webpack": "^5.97.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.26.7",
-    "@babel/eslint-parser": "^7.26.5",
+    "@babel/core": "^7.27.1",
+    "@babel/eslint-parser": "^7.27.1",
     "@babel/plugin-syntax-flow": "^7.26.0",
     "@babel/plugin-transform-react-jsx": "^7.25.9",
     "@babel/preset-react": "^7.26.3",
@@ -64,8 +64,8 @@
     "eslint-plugin-react": "^7.37.4",
     "eslint-plugin-react-hooks": "^5.1.0",
     "gatsby-plugin-postcss": "^6.14.0",
-    "postcss": "^8.5.1",
-    "prettier": "^3.4.2",
+    "postcss": "^8.5.3",
+    "prettier": "^3.5.3",
     "tailwindcss": "^3.4.17"
   },
   "repository": {
