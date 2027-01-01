@@ -7296,10 +7296,10 @@ gatsby-source-filesystem@^5.14.0:
     valid-url "^1.0.9"
     xstate "^4.38.0"
 
-gatsby-source-flotiq@^5.3.1:
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/gatsby-source-flotiq/-/gatsby-source-flotiq-5.3.1.tgz#90de7a67ec2154fd2abc11411f1c96a0f94a65f2"
-  integrity sha512-5ewdhqcGQr6fyqy8887Jf2ABrIiHTcaGXCVRKQh7gE1Eceitp9eTEY0bDXWhqOyXR2Mp+Hklisg6SAtqTGci3Q==
+gatsby-source-flotiq@^5.4.0:
+  version "5.4.0"
+  resolved "https://registry.yarnpkg.com/gatsby-source-flotiq/-/gatsby-source-flotiq-5.4.0.tgz#6cb2f9e46e67699250f72eab2e55ee354a91d1b5"
+  integrity sha512-ZUkEzhsQj2BySE/ukexbQkoaSqGQtaYU0GtYza7s09CFb4FufwMHxsNFV+vL5l8q7LEHcbw5xFGDNSrXBFihDQ==
   dependencies:
     gatsby-core-utils "^4.14.0"
     gatsby-source-filesystem "^5.14.0"
